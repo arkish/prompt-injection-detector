@@ -3,6 +3,7 @@
 [![CI](https://github.com/arkish/prompt-injection-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/arkish/prompt-injection-detector/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://arkish-prompt-injection-detector.streamlit.app)
 
 A production-grade, multi-layer prompt injection detection system that combines **heuristic pattern matching** with a **fine-tuned transformer classifier** to protect LLM-powered applications in real-time.
 
@@ -154,7 +155,10 @@ async def chat(body: dict):
 
 ### Dashboard
 
+**[Try the live demo →](https://arkish-prompt-injection-detector.streamlit.app)**
+
 ```bash
+# Or run locally
 streamlit run src/prompt_guard/dashboard.py
 ```
 
